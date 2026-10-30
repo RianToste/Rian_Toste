@@ -4,7 +4,7 @@
 
 - 🌍 Location: **Lisbon** 
 - 🔥 Age: 17y
-- 📫 How to reach me: [Email](riantoste05@gmail.com)
+- 📫 How to reach me:[Email](riantoste05@gmail.com)
 - 🐍 I am a Backend Dev in Python 
 
 ---
